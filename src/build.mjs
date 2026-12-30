@@ -25,18 +25,18 @@ const T = {
   es: {
     role: 'Desarrollador full stack', role2: 'Estudiante de Ingeniería de Software', open: 'Abierto a ofertas de trabajo', contrib: 'contribuciones', year: 'en el último año',
     actTitle: 'Actividad en GitHub', actSub: (n) => `${n} contribuciones en el último año. Aquí, los últimos seis meses.`, less: 'Menos', more: 'Más', locale: 'es',
-    info: [['Nombre', 'Tommisan Regalado'], ['Rol', 'Full stack'], ['Base', 'República Dominicana'], ['Estudios', 'Ing. de Software, UAPA'], ['Lenguajes', 'TypeScript, JavaScript'], ['Productos', 'QuoteMade, jevi, MadeKick'], ['Contacto', 'jevilab.com']],
+    info: [['Nombre', 'Tommisan Regalado'], ['Rol', 'Full stack'], ['Base', 'República Dominicana'], ['Estudios', 'Ing. de Software, UAPA'], ['Lenguajes', 'TypeScript, JavaScript'], ['Productos', 'QuoteMade, jevi, MadeKick'], ['Portafolio', 'tommisanregalado.com']],
     contribRow: 'Contribuciones',
     cards: { quotemade: ['QuoteMade', 'Cotizaciones, clientes y cobros en una app', 'En línea'], jevi: ['jevi', 'Webs, tiendas y sistemas para negocios', 'En línea'], madekick: ['MadeKick', 'Documentos profesionales con plantillas', 'En desarrollo'] },
-    buttons: { contact: 'Escríbeme', instagram: 'Instagram' },
+    buttons: { contact: 'Escríbeme', portfolio: 'Portafolio', instagram: 'Instagram' },
   },
   en: {
     role: 'Full stack developer', role2: 'Software Engineering student', open: 'Open to job offers', contrib: 'contributions', year: 'in the last year',
     actTitle: 'GitHub activity', actSub: (n) => `${n} contributions in the last year. Shown here: the last six months.`, less: 'Less', more: 'More', locale: 'en',
-    info: [['Name', 'Tommisan Regalado'], ['Role', 'Full stack'], ['Based in', 'Dominican Republic'], ['Studies', 'Software Eng., UAPA'], ['Languages', 'TypeScript, JavaScript'], ['Products', 'QuoteMade, jevi, MadeKick'], ['Contact', 'jevilab.com']],
+    info: [['Name', 'Tommisan Regalado'], ['Role', 'Full stack'], ['Based in', 'Dominican Republic'], ['Studies', 'Software Eng., UAPA'], ['Languages', 'TypeScript, JavaScript'], ['Products', 'QuoteMade, jevi, MadeKick'], ['Portfolio', 'tommisanregalado.com']],
     contribRow: 'Contributions',
     cards: { quotemade: ['QuoteMade', 'Quotes, clients and payments in one app', 'Live'], jevi: ['jevi', 'Websites, shops and systems for businesses', 'Live'], madekick: ['MadeKick', 'Professional documents from templates', 'In development'] },
-    buttons: { contact: 'Contact me', instagram: 'Instagram' },
+    buttons: { contact: 'Contact me', portfolio: 'Portfolio', instagram: 'Instagram' },
   },
 };
 
@@ -137,6 +137,6 @@ const stats = await loadStats();
 for (const [lang, t] of Object.entries(T)) {
   const dir = here(`../panels/${lang}/`);
   mkdirSync(dir, { recursive: true });
-  const files = { nombre: nameplate(), inicio: hero(t, stats), actividad: activity(t, stats), escaner: scan(t, stats), quotemade: card('quotemade', t, false), jevi: card('jevi', t, true), madekick: card('madekick', t, false), 'boton-contacto': button(t.buttons.contact, true), 'boton-quotemade': button('QuoteMade', false), 'boton-jevi': button('jevilab.com', false), 'boton-linkedin': button('LinkedIn', false), 'boton-instagram': button(t.buttons.instagram, false) };
+  const files = { nombre: nameplate(), inicio: hero(t, stats), actividad: activity(t, stats), escaner: scan(t, stats), quotemade: card('quotemade', t, false), jevi: card('jevi', t, true), madekick: card('madekick', t, false), 'boton-contacto': button(t.buttons.contact, true), 'boton-quotemade': button('QuoteMade', false), 'boton-jevi': button('jevilab.com', false), 'boton-portafolio': button(t.buttons.portfolio, false), 'boton-linkedin': button('LinkedIn', false), 'boton-instagram': button(t.buttons.instagram, false) };
   for (const [name, content] of Object.entries(files)) writeFileSync(new URL(`${name}.svg`, dir), content);
 }

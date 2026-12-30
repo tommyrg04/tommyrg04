@@ -8,6 +8,7 @@ Convierto ideas en productos web que la gente puede usar. Me encargo del recorri
 
 <p>
 <a href="https://jevilab.com/contacto/"><img src="panels/es/boton-contacto.svg" height="44" alt="Escríbeme"></a>
+<a href="https://tommisanregalado.com"><img src="panels/es/boton-portafolio.svg" height="44" alt="Ver mi portafolio"></a>
 <a href="https://www.linkedin.com/in/tommisan-regalado-alonzo-741a4b413"><img src="panels/es/boton-linkedin.svg" height="44" alt="LinkedIn de Tommisan"></a>
 <a href="https://quotemade.site"><img src="panels/es/boton-quotemade.svg" height="44" alt="Ver QuoteMade"></a>
 <a href="https://jevilab.com"><img src="panels/es/boton-jevi.svg" height="44" alt="Ver jevilab.com"></a>
@@ -51,4 +52,4 @@ Convierto ideas en productos web que la gente puede usar. Me encargo del recorri
 - **Experiencia:** auxiliar de análisis de expedientes académicos en UAPA desde 2025, donde he ayudado a automatizar procesos.
 - **Cómo trabajo:** muestro algo que se pueda tocar, lo pruebo yo primero y sigo mejorándolo después de lanzarlo.
 
-**¿Buscas a alguien para tu equipo?** Escríbeme por [LinkedIn](https://www.linkedin.com/in/tommisan-regalado-alonzo-741a4b413) o desde [mi web](https://jevilab.com/contacto/).
+**¿Buscas a alguien para tu equipo?** Escríbeme por [LinkedIn](https://www.linkedin.com/in/tommisan-regalado-alonzo-741a4b413) o a [hola@tommisanregalado.com](mailto:hola@tommisanregalado.com). Mi portafolio está en [tommisanregalado.com](https://tommisanregalado.com).
