@@ -45,7 +45,8 @@ I turn ideas into web products people can use. I handle the whole path: idea, de
 
 <img src="panels/en/escaner.svg" width="100%" alt="Portrait of Tommisan made of characters, next to his details">
 
-- **Studies:** Software Engineering at UAPA (in progress), Full Stack Web Development at Talento Digital (2025) and Harvard's CS50P (in progress).
+- **Studies:** Software Engineering at UAPA (in progress), Full Stack Web Development at Talento Digital (2025) and Harvard's CS50P, programming with Python (completed).
+- **Always learning:** I study on my own, watch videos and try each new technology that comes out.
 - **Experience:** academic records analysis assistant at UAPA since 2025, where I have helped automate processes.
 - **How I work:** I show something you can touch, test it myself first and keep improving it after launch.
 

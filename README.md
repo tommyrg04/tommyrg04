@@ -45,7 +45,8 @@ Convierto ideas en productos web que la gente puede usar. Me encargo del recorri
 
 <img src="panels/es/escaner.svg" width="100%" alt="Retrato de Tommisan hecho con caracteres, junto a sus datos">
 
-- **Estudios:** Ingeniería de Software en UAPA (en curso), Desarrollo Web Full Stack en Talento Digital (2025) y CS50P de Harvard (en curso).
+- **Estudios:** Ingeniería de Software en UAPA (en curso), Desarrollo Web Full Stack en Talento Digital (2025) y CS50P, programación con Python, de Harvard (completado).
+- **Sigo aprendiendo:** estudio por mi cuenta, veo videos y pruebo cada tecnología nueva que sale.
 - **Experiencia:** auxiliar de análisis de expedientes académicos en UAPA desde 2025, donde he ayudado a automatizar procesos.
 - **Cómo trabajo:** muestro algo que se pueda tocar, lo pruebo yo primero y sigo mejorándolo después de lanzarlo.
 
