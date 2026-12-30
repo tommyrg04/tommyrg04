@@ -47,6 +47,8 @@ I turn ideas into web products people can use. I handle the whole path: idea, de
 
 <img src="panels/en/escaner.svg" width="100%" alt="Portrait of Tommisan made of characters, next to his details">
 
+- **Languages:** TypeScript, JavaScript, Python, C++, HTML and CSS.
+- **Tools:** React, Next.js, Astro, Ionic, Tailwind CSS, Supabase and Cloudflare.
 - **Studies:** Software Engineering at UAPA (in progress), Full Stack Web Development at Talento Digital (2025) and Harvard's CS50P, programming with Python (completed).
 - **Always learning:** I keep my skills current through self-directed study and apply new technologies in real projects.
 - **Experience:** academic records analysis assistant at UAPA since 2025, where I have helped automate processes.

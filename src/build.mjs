@@ -25,7 +25,7 @@ const T = {
   es: {
     role: 'Desarrollador full stack', role2: 'Estudiante de Ingeniería de Software', open: 'Abierto a ofertas de trabajo', contrib: 'contribuciones', year: 'en el último año',
     actTitle: 'Actividad en GitHub', actSub: (n) => `${n} contribuciones en el último año. Aquí, los últimos seis meses.`, less: 'Menos', more: 'Más', locale: 'es',
-    info: [['Nombre', 'Tommisan Regalado'], ['Rol', 'Full stack'], ['Base', 'República Dominicana'], ['Estudios', 'Ing. de Software, UAPA'], ['Lenguajes', 'TypeScript, JavaScript'], ['Productos', 'QuoteMade, jevi, MadeKick'], ['Portafolio', 'tommisanregalado.com']],
+    info: [['Nombre', 'Tommisan Regalado'], ['Rol', 'Full stack'], ['Base', 'República Dominicana'], ['Estudios', 'Ing. de Software, UAPA'], ['Lenguajes', 'TypeScript, Python, C++'], ['Productos', 'QuoteMade, jevi, MadeKick'], ['Portafolio', 'tommisanregalado.com']],
     contribRow: 'Contribuciones',
     cards: { quotemade: ['QuoteMade', 'Cotizaciones, clientes y cobros en una app', 'En línea'], jevi: ['jevi', 'Webs, tiendas y sistemas para negocios', 'En línea'], madekick: ['MadeKick', 'Documentos profesionales con plantillas', 'En desarrollo'] },
     buttons: { contact: 'Escríbeme', portfolio: 'Portafolio', instagram: 'Instagram' },
@@ -33,7 +33,7 @@ const T = {
   en: {
     role: 'Full stack developer', role2: 'Software Engineering student', open: 'Open to job offers', contrib: 'contributions', year: 'in the last year',
     actTitle: 'GitHub activity', actSub: (n) => `${n} contributions in the last year. Shown here: the last six months.`, less: 'Less', more: 'More', locale: 'en',
-    info: [['Name', 'Tommisan Regalado'], ['Role', 'Full stack'], ['Based in', 'Dominican Republic'], ['Studies', 'Software Eng., UAPA'], ['Languages', 'TypeScript, JavaScript'], ['Products', 'QuoteMade, jevi, MadeKick'], ['Portfolio', 'tommisanregalado.com']],
+    info: [['Name', 'Tommisan Regalado'], ['Role', 'Full stack'], ['Based in', 'Dominican Republic'], ['Studies', 'Software Eng., UAPA'], ['Languages', 'TypeScript, Python, C++'], ['Products', 'QuoteMade, jevi, MadeKick'], ['Portfolio', 'tommisanregalado.com']],
     contribRow: 'Contributions',
     cards: { quotemade: ['QuoteMade', 'Quotes, clients and payments in one app', 'Live'], jevi: ['jevi', 'Websites, shops and systems for businesses', 'Live'], madekick: ['MadeKick', 'Professional documents from templates', 'In development'] },
     buttons: { contact: 'Contact me', portfolio: 'Portfolio', instagram: 'Instagram' },
@@ -77,10 +77,10 @@ function nameplate() {
 }
 
 function hero(t, stats) {
-  const h = 306;
-  const chips = ['TypeScript', 'React', 'Next.js', 'Supabase', 'Cloudflare'];
-  let x = 44, chipSvg = '';
-  for (const c of chips) { const w = c.length * 11.2 + 36; chipSvg += `<rect x="${x}" y="222" width="${w}" height="42" rx="21" fill="#0e2a23" stroke="${C.line}" stroke-width="1.5"/><text x="${x + w / 2}" y="249" font-size="19" text-anchor="middle">${c}</text>`; x += w + 12; }
+  const h = 360;
+  const rows = [['TypeScript', 'JavaScript', 'Python', 'C++', 'HTML', 'CSS'], ['React', 'Next.js', 'Astro', 'Supabase', 'Cloudflare']];
+  let chipSvg = '';
+  rows.forEach((chips, row) => { let x = 44; const y = 222 + row * 54; for (const c of chips) { const w = c.length * 11.2 + 36; chipSvg += `<rect x="${x}" y="${y}" width="${w}" height="42" rx="21" fill="#0e2a23" stroke="${C.line}" stroke-width="1.5"/><text x="${x + w / 2}" y="${y + 27}" font-size="19" text-anchor="middle">${c}</text>`; x += w + 12; } });
   return svg(W, h, `Tommisan Regalado. ${t.role}. ${t.open}.`, ['g5', 'g7'], '', `${frame(h)}<clipPath id="av"><circle cx="112" cy="122" r="66"/></clipPath><image x="46" y="56" width="132" height="132" clip-path="url(#av)" xlink:href="data:image/jpeg;base64,${b64('img/avatar.jpg')}"/><circle cx="112" cy="122" r="68" fill="none" stroke="${C.mint}" stroke-width="3"/>
 <text class="b" x="206" y="98" font-size="46" letter-spacing="-1">Tommisan Regalado</text><text class="b k" x="206" y="135" font-size="25">${t.role}</text><text class="s" x="206" y="167" font-size="21">${t.role2}</text><circle cx="213" cy="192" r="6" fill="${C.mint}"/><text x="228" y="199" font-size="20">${t.open}</text>
 <text class="b k" x="796" y="152" font-size="44" text-anchor="end">${stats.total}</text><text class="s" x="796" y="177" font-size="17" text-anchor="end">${t.contrib}</text><text class="s" x="796" y="198" font-size="17" text-anchor="end">${t.year}</text>${chipSvg}`);
