@@ -137,6 +137,6 @@ const stats = await loadStats();
 for (const [lang, t] of Object.entries(T)) {
   const dir = here(`../panels/${lang}/`);
   mkdirSync(dir, { recursive: true });
-  const files = { nombre: nameplate(), inicio: hero(t, stats), actividad: activity(t, stats), escaner: scan(t, stats), quotemade: card('quotemade', t, false), jevi: card('jevi', t, true), madekick: card('madekick', t, false), 'boton-contacto': button(t.buttons.contact, true), 'boton-quotemade': button('QuoteMade', false), 'boton-jevi': button('jevilab.com', false), 'boton-instagram': button(t.buttons.instagram, false) };
+  const files = { nombre: nameplate(), inicio: hero(t, stats), actividad: activity(t, stats), escaner: scan(t, stats), quotemade: card('quotemade', t, false), jevi: card('jevi', t, true), madekick: card('madekick', t, false), 'boton-contacto': button(t.buttons.contact, true), 'boton-quotemade': button('QuoteMade', false), 'boton-jevi': button('jevilab.com', false), 'boton-linkedin': button('LinkedIn', false), 'boton-instagram': button(t.buttons.instagram, false) };
   for (const [name, content] of Object.entries(files)) writeFileSync(new URL(`${name}.svg`, dir), content);
 }

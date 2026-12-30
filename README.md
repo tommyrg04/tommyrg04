@@ -8,6 +8,7 @@ Convierto ideas en productos web que la gente puede usar. Me encargo del recorri
 
 <p>
 <a href="https://jevilab.com/contacto/"><img src="panels/es/boton-contacto.svg" height="44" alt="Escríbeme"></a>
+<a href="https://www.linkedin.com/in/tommisan-regalado-alonzo-741a4b413"><img src="panels/es/boton-linkedin.svg" height="44" alt="LinkedIn de Tommisan"></a>
 <a href="https://quotemade.site"><img src="panels/es/boton-quotemade.svg" height="44" alt="Ver QuoteMade"></a>
 <a href="https://jevilab.com"><img src="panels/es/boton-jevi.svg" height="44" alt="Ver jevilab.com"></a>
 <a href="https://www.instagram.com/tomrgld"><img src="panels/es/boton-instagram.svg" height="44" alt="Instagram de Tommisan"></a>
@@ -46,8 +47,8 @@ Convierto ideas en productos web que la gente puede usar. Me encargo del recorri
 <img src="panels/es/escaner.svg" width="100%" alt="Retrato de Tommisan hecho con caracteres, junto a sus datos">
 
 - **Estudios:** Ingeniería de Software en UAPA (en curso), Desarrollo Web Full Stack en Talento Digital (2025) y CS50P, programación con Python, de Harvard (completado).
-- **Sigo aprendiendo:** estudio por mi cuenta, veo videos y pruebo cada tecnología nueva que sale.
+- **Sigo aprendiendo:** me actualizo de forma constante con formación autodidacta y llevo las tecnologías nuevas a proyectos reales.
 - **Experiencia:** auxiliar de análisis de expedientes académicos en UAPA desde 2025, donde he ayudado a automatizar procesos.
 - **Cómo trabajo:** muestro algo que se pueda tocar, lo pruebo yo primero y sigo mejorándolo después de lanzarlo.
 
-**¿Buscas a alguien para tu equipo?** [Escríbeme](https://jevilab.com/contacto/) y te cuento más.
+**¿Buscas a alguien para tu equipo?** Escríbeme por [LinkedIn](https://www.linkedin.com/in/tommisan-regalado-alonzo-741a4b413) o desde [mi web](https://jevilab.com/contacto/).

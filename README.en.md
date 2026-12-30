@@ -8,6 +8,7 @@ I turn ideas into web products people can use. I handle the whole path: idea, de
 
 <p>
 <a href="https://jevilab.com/contacto/"><img src="panels/en/boton-contacto.svg" height="44" alt="Contact me"></a>
+<a href="https://www.linkedin.com/in/tommisan-regalado-alonzo-741a4b413"><img src="panels/en/boton-linkedin.svg" height="44" alt="Tommisan's LinkedIn"></a>
 <a href="https://quotemade.site/en/"><img src="panels/en/boton-quotemade.svg" height="44" alt="See QuoteMade"></a>
 <a href="https://jevilab.com/en/"><img src="panels/en/boton-jevi.svg" height="44" alt="See jevilab.com"></a>
 <a href="https://www.instagram.com/tomrgld"><img src="panels/en/boton-instagram.svg" height="44" alt="Tommisan's Instagram"></a>
@@ -46,8 +47,8 @@ I turn ideas into web products people can use. I handle the whole path: idea, de
 <img src="panels/en/escaner.svg" width="100%" alt="Portrait of Tommisan made of characters, next to his details">
 
 - **Studies:** Software Engineering at UAPA (in progress), Full Stack Web Development at Talento Digital (2025) and Harvard's CS50P, programming with Python (completed).
-- **Always learning:** I study on my own, watch videos and try each new technology that comes out.
+- **Always learning:** I keep my skills current through self-directed study and apply new technologies in real projects.
 - **Experience:** academic records analysis assistant at UAPA since 2025, where I have helped automate processes.
 - **How I work:** I show something you can touch, test it myself first and keep improving it after launch.
 
-**Looking for someone for your team?** [Get in touch](https://jevilab.com/contacto/) and I'll tell you more.
+**Looking for someone for your team?** Reach me on [LinkedIn](https://www.linkedin.com/in/tommisan-regalado-alonzo-741a4b413) or through [my website](https://jevilab.com/contacto/).
