@@ -49,7 +49,7 @@ Convierto ideas en productos web que la gente puede usar. Me encargo del recorri
 
 - **Lenguajes:** TypeScript, JavaScript, Python, C++, HTML y CSS.
 - **Herramientas:** React, Next.js, Astro, Ionic, Tailwind CSS, Supabase y Cloudflare.
-- **Estudios:** Ingeniería de Software en UAPA (en curso), Desarrollo Web Full Stack en Talento Digital (2025) y CS50P, programación con Python, de Harvard (completado).
+- **Estudios:** Ingeniería de Software en UAPA (en curso) y Desarrollo Web Full Stack en Talento Digital (2026).
 - **Sigo aprendiendo:** me actualizo de forma constante con formación autodidacta y llevo las tecnologías nuevas a proyectos reales.
 - **Experiencia:** auxiliar de análisis de expedientes académicos en UAPA desde 2025, donde he ayudado a automatizar procesos.
 - **Cómo trabajo:** muestro algo que se pueda tocar, lo pruebo yo primero y sigo mejorándolo después de lanzarlo.

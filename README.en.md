@@ -49,7 +49,7 @@ I turn ideas into web products people can use. I handle the whole path: idea, de
 
 - **Languages:** TypeScript, JavaScript, Python, C++, HTML and CSS.
 - **Tools:** React, Next.js, Astro, Ionic, Tailwind CSS, Supabase and Cloudflare.
-- **Studies:** Software Engineering at UAPA (in progress), Full Stack Web Development at Talento Digital (2025) and Harvard's CS50P, programming with Python (completed).
+- **Studies:** Software Engineering at UAPA (in progress) and Full Stack Web Development at Talento Digital (2026).
 - **Always learning:** I keep my skills current through self-directed study and apply new technologies in real projects.
 - **Experience:** academic records analysis assistant at UAPA since 2025, where I have helped automate processes.
 - **How I work:** I show something you can touch, test it myself first and keep improving it after launch.
