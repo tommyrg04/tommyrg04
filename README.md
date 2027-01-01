@@ -12,7 +12,7 @@ Convierto ideas en productos web que la gente puede usar. Me encargo del recorri
 <a href="https://www.linkedin.com/in/tommisan-regalado-alonzo-741a4b413"><img src="panels/es/boton-linkedin.svg" height="44" alt="LinkedIn de Tommisan"></a>
 <a href="https://quotemade.site"><img src="panels/es/boton-quotemade.svg" height="44" alt="Ver QuoteMade"></a>
 <a href="https://jevilab.com"><img src="panels/es/boton-jevi.svg" height="44" alt="Ver jevilab.com"></a>
-<a href="https://www.instagram.com/tomrgld"><img src="panels/es/boton-instagram.svg" height="44" alt="Instagram de Tommisan"></a>
+<a href="https://www.instagram.com/tommisanregalado"><img src="panels/es/boton-instagram.svg" height="44" alt="Instagram de Tommisan"></a>
 </p>
 
 ## Proyectos

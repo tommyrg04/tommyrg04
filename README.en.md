@@ -12,7 +12,7 @@ I turn ideas into web products people can use. I handle the whole path: idea, de
 <a href="https://www.linkedin.com/in/tommisan-regalado-alonzo-741a4b413"><img src="panels/en/boton-linkedin.svg" height="44" alt="Tommisan's LinkedIn"></a>
 <a href="https://quotemade.site/en/"><img src="panels/en/boton-quotemade.svg" height="44" alt="See QuoteMade"></a>
 <a href="https://jevilab.com/en/"><img src="panels/en/boton-jevi.svg" height="44" alt="See jevilab.com"></a>
-<a href="https://www.instagram.com/tomrgld"><img src="panels/en/boton-instagram.svg" height="44" alt="Tommisan's Instagram"></a>
+<a href="https://www.instagram.com/tommisanregalado"><img src="panels/en/boton-instagram.svg" height="44" alt="Tommisan's Instagram"></a>
 </p>
 
 ## Projects
