@@ -36,7 +36,6 @@ Convierto ideas en productos web que la gente puede usar. Me encargo del recorri
 
 - **[Puntadas Divinas](https://puntadasdivinas.win)**: tienda real de una clienta, con catálogo y panel de administración. <sub>HTML, JavaScript, Cloudflare Workers</sub>
 - **[QuoteMade Ionic](https://github.com/tommyrg04/quotemade-ionic)**: versión móvil con gestos táctiles, para la universidad. <sub>TypeScript, Ionic, React</sub>
-- **[A Little Christmas Note](https://github.com/tommyrg04/little-christmas-note)**: carta de Navidad interactiva para mis amigos. <sub>HTML, CSS, JavaScript</sub>
 - **Product HQ**: panel privado para manejar mis productos. <sub>TypeScript, Next.js, Supabase</sub>
 
 ## Mi actividad

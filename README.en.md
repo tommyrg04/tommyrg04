@@ -36,7 +36,6 @@ I turn ideas into web products people can use. I handle the whole path: idea, de
 
 - **[Puntadas Divinas](https://puntadasdivinas.win)**: a client's live shop, with a catalogue and an admin panel. <sub>HTML, JavaScript, Cloudflare Workers</sub>
 - **[QuoteMade Ionic](https://github.com/tommyrg04/quotemade-ionic)**: mobile version with touch gestures, for university. <sub>TypeScript, Ionic, React</sub>
-- **[A Little Christmas Note](https://github.com/tommyrg04/little-christmas-note)**: an interactive Christmas letter for my friends. <sub>HTML, CSS, JavaScript</sub>
 - **Product HQ**: a private dashboard to manage my products. <sub>TypeScript, Next.js, Supabase</sub>
 
 ## My activity
